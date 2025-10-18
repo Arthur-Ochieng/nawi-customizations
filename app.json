@@ -1,0 +1,39 @@
+{
+  "id": "80d7a221-36f4-4c0c-ae06-abd58cedc135",
+  "name": "Nawi Customizations",
+  "publisher": "Software Dynamics Limited Group",
+  "version": "1.0.0.3",
+  "brief": "Nawi Customizations",
+  "description": "Keep your promise of paying your employees the right pay at the right time, across regions. Overcome the hurdle of constant payroll updates - from tax to regulatory changes - through an organized system. With integrated Time & Attendance and Expense modules, Ramco offers a Cloud Based Global Payroll Software that can be deployed on-cloud, on-premise or as a managed service offering. With My Payroll 365, you get to save money on outsourcing payroll activities.",
+  "privacyStatement": "https://softwaredynamicsgroup.com/privacypolicy/",
+  "EULA": "https://softwaredynamicsgroup.com/eula/",
+  "help": "https://softwaredynamicsgroup.com/payroll-for-dynamics-365/",
+  "url": "https://softwaredynamicsgroup.com/payroll-for-dynamics-365/",
+  "logo": "images/logo.png",
+  "dependencies": [
+{
+"id": "e8c8d226-71b3-4a84-a7da-c20d18d439f3",
+"name": "My Payroll 365",
+"publisher": "SOFTWARE DYNAMICS LIMITED",
+"version": "1.3.6.7"
+}
+],
+  "screenshots": [],
+  "platform": "1.0.0.0",
+  "application": "26.5.0.0",
+  "idRanges": [
+    {
+      "from": 50100,
+      "to": 50149
+    }
+  ],
+  "resourceExposurePolicy": {
+    "allowDebugging": true,
+    "allowDownloadingSource": true,
+    "includeSourceInSymbolFile": true
+  },
+  "runtime": "14.0",
+  "features": [
+    "NoImplicitWith"
+  ]
+}
